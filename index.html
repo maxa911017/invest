@@ -363,6 +363,57 @@ html,body{margin:0;height:100%}
 
 /* v5：統整後的做法 */
 .scroll>*{flex-shrink:0}
+.votebanner{display:flex;align-items:center;gap:10px;width:100%;border:0;border-radius:16px;padding:10px 12px;background:linear-gradient(120deg,#e9f1fd,#fff4e2);font:inherit;color:var(--a-ink);cursor:pointer}
+.votebanner svg{margin-right:-10px}
+.votehero{background:linear-gradient(135deg,#1f4f8c,#306bb7);color:#fff;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:6px;font-size:13.5px;line-height:1.6}
+.votehero b{font-size:17px}
+.ipcard{width:100%;background:#fff;border:2px solid #e3e5ea;border-bottom-width:4px;border-radius:18px;padding:12px;font:inherit;color:var(--a-ink);cursor:pointer;display:flex;flex-direction:column;gap:8px}
+.ipcard.on{border-color:#306bb7;background:#f2f7ff}
+.ipcard:disabled{cursor:default;opacity:1}
+.ipcard .radio{width:22px;height:22px;border-radius:50%;border:2px solid #c9ccd4;display:grid;place-items:center;color:#306bb7;font-size:14px;flex:none}
+.ipcard.on .radio{border-color:#306bb7}
+.ipq{background:#f6f7f9;border-radius:10px;padding:8px 10px;font-size:14px;text-align:left;line-height:1.6}
+.vbar{position:relative;height:24px;background:#eef0f4;border-radius:12px;overflow:hidden}
+.vbar i{position:absolute;left:0;top:0;bottom:0;background:#9cc0ef;border-radius:12px}
+.vbar span{position:relative;font-size:12.5px;font-weight:700;line-height:24px;padding-left:10px}
+.tour{position:absolute;left:14px;right:14px;top:50%;transform:translateY(-50%);max-height:92%;background:#fff;border-radius:22px;z-index:25;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.tour-h{display:flex;align-items:center;gap:8px;padding:12px 14px 8px}
+.tour-h b{flex:1;font-size:15px}
+.tskip{border:0;background:none;font:inherit;font-size:13.5px;color:var(--a-sub);cursor:pointer}
+.tour-art{background:linear-gradient(160deg,#fff1dc,#e6eefb);display:grid;place-items:center;padding:16px 0}
+.tour-b{padding:14px 18px 4px}
+.tour-b h3{margin:0 0 6px;font-size:19px}
+.tour-b p{margin:0;font-size:14.5px;line-height:1.75;color:#3d3e46}
+.tdots{display:flex;gap:6px;justify-content:center;padding:10px 0 4px}
+.tdots i{width:7px;height:7px;border-radius:50%;background:#d9dbe1}
+.tdots i.on{width:20px;border-radius:4px;background:#e8952a}
+.tour-f{display:flex;gap:8px;padding:10px 14px 14px}
+.tour-f>*{flex:1}
+.mk{position:relative;width:160px;height:232px;background:linear-gradient(165deg,#f8e6d4,#eceef8);border:5px solid #1c1d22;border-radius:22px;overflow:hidden;padding:6px}
+.mk i{display:block;background:#e3e5ea;border-radius:4px;height:7px}
+.mk-top{display:flex;align-items:center;gap:4px;height:26px}
+.mk-top .mk-av{width:18px;height:18px;border-radius:50%;background:#c9cad2}
+.mk-top .mk-pill{width:22px;height:9px;background:#306bb7;border-radius:6px}
+.mk-sp{flex:1}
+.mk-top .mk-coin{width:24px;height:20px;background:rgba(118,120,138,.15);border-radius:6px;font-style:normal;font-size:11px;text-align:center;line-height:20px}
+.mk-top .mk-ic{width:20px;height:20px;border-radius:6px;background:rgba(118,120,138,.15)}
+.mk-card{background:#fff;border-radius:10px;padding:8px;margin-top:6px;display:flex;flex-direction:column;gap:6px}
+.mk-card .mk-why{height:9px;background:#fde7c8;border:1px dashed #f0b878;width:100%}
+.mk-fab{position:absolute;left:104px;top:162px;width:46px;height:20px;background:#fff;border:1px solid #f0b878;border-radius:10px;font-size:10px;text-align:center;line-height:18px}
+.mk-nav{position:absolute;left:0;right:0;bottom:0;height:30px;background:#fff;display:flex;justify-content:space-around;align-items:center;padding:0 6px}
+.mk-nav i{width:14px;height:14px;border-radius:4px}
+.mk-nav b{width:26px;height:26px;border-radius:50%;background:#306bb7;color:#fff;font-size:13px;text-align:center;line-height:26px;margin-top:-12px;border:2px solid #fff}
+.mk-ring{position:absolute;border:3px solid #e0552b;border-radius:12px;box-shadow:0 0 0 4px rgba(224,85,43,.25)}
+@media (prefers-reduced-motion:no-preference){.mk-ring{animation:pulse 1.4s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(224,85,43,.08)}}}
+.rsrow{display:flex;flex-direction:column;gap:1px;padding:6px 8px;border-radius:10px;background:#f6f7f9;font-size:14px;width:100%}
+.expbtn{position:relative;display:flex;align-items:center;flex-direction:column;width:auto;min-width:48px;height:auto;padding:4px 6px 2px;gap:0}
+.expbtn .explab{font-size:9.5px;font-weight:700;color:#8a4b00;line-height:1.2}
+.expbtn .dot{position:absolute;top:3px;right:6px;width:8px;height:8px;border-radius:50%;background:#e0552b;border:1.5px solid #fff}
+.expnote{background:#fff3dc;border:1.5px solid #f0b878;border-radius:12px;padding:8px 10px;font-size:13px;color:#5c3a00;line-height:1.55}
+.expgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.expcard{background:#fff;border:0;border-radius:16px;padding:12px;text-align:left;font:inherit;color:var(--a-ink);cursor:pointer;display:flex;flex-direction:column;gap:4px;font-size:12.5px;line-height:1.45;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.expcard .ic{font-size:26px}
+.expcard b{font-size:15px}
 .fab{padding:4px 12px 4px 4px}
 .fab svg{width:34px;height:37px}
 .livebuy{background:#fff;border:1.5px solid var(--blue);border-radius:14px;padding:10px 12px;font-size:16px;line-height:1.5}
@@ -411,7 +462,7 @@ select.sel{border:1.5px solid var(--hair);border-radius:10px;padding:8px 10px;fo
       <div class="scroll" id="scroll"></div>
       <div id="fixedBar"></div>
       <div class="nav" id="nav"></div>
-      <button class="fab" id="fab" type="button" aria-label="問小芽"></button>
+      <button class="fab" id="fab" type="button" aria-label="問⟦IP⟧"></button>
       <div id="overlay"></div>
       <div id="toastBox"></div>
     </div>
@@ -482,7 +533,7 @@ function fresh(){
       {d:'2026/06/06',side:'買',sym:'0056',qty:400,price:35.1,reason:'存股領息'},
     ],
     reviews:{}, dcas:[], _dca:null, cmp:['0050','0056'], calc:{amt:5000,drop:10},
-    compared:false, tried:false, reviewed:false,
+    compared:false, tried:false, reviewed:false, simCash:100000, ip:'armo', myVote:null, voteSel:null, tour:null, welcome:false, rsFilter:'全部', simHold:{}, simOrder:null, calcSym:null,
     done:[], xp:30, streak:3, today:0, goal:20, studiedToday:false, lastResult:null, pts:90, credit:0, ledger:[], goalHit:false, chests:[], streak7:false,
     homeTab:'自選/庫存', homeChip:'庫存', watchTab:'庫存', tradeSub:'order', invSeg:'全部庫存', mktSeg:'ETF 白話',
     ai:{open:false,msgs:[]}, lesson:null, sheet:null,
@@ -496,7 +547,9 @@ const TABS = ['home','watch','trade','market','service'];
 function go(name,p={}){ stack.push(cur); cur={name,p}; S.sheet=null; render(); }
 function back(){ if(stack.length){ cur=stack.pop(); S.sheet=null; render(); } }
 function tab(name){ stack=[]; cur={name,p:{}}; S.sheet=null; S.ai.open=false; render(); }
-function toast(t){ const b=$('#toastBox'); b.innerHTML=`<div class="toast">${t}</div>`; clearTimeout(toast.t); toast.t=setTimeout(()=>b.innerHTML='',2000); }
+function fixIP(root){ root=root||$('#phone'); const n=ipName(); const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT); let t; while((t=w.nextNode())){ if(t.nodeValue.includes('⟦IP⟧')) t.nodeValue=t.nodeValue.split('⟦IP⟧').join(n); }
+  root.querySelectorAll('[aria-label*="⟦IP⟧"],[placeholder*="⟦IP⟧"],[data-q*="⟦IP⟧"]').forEach(e=>{ ['aria-label','placeholder'].forEach(a=>{ const v=e.getAttribute(a); if(v&&v.includes('⟦IP⟧')) e.setAttribute(a,v.split('⟦IP⟧').join(n)); }); }); }
+function toast(t){ const b=$('#toastBox'); b.innerHTML=`<div class="toast">${t}</div>`; fixIP(b); clearTimeout(toast.t); toast.t=setTimeout(()=>b.innerHTML='',2000); }
 
 function hv(s){ const h=S.holdings[s]; return h? h.qty*P[s].price : 0; }
 function total(){ return Object.keys(S.holdings).reduce((a,s)=>a+hv(s),0); }
@@ -512,23 +565,60 @@ function listFor(k){ return k==='庫存'?Object.keys(S.holdings):(S.watch[k]||[]
 function acctRow(){ return `<div class="acct"><span class="dots2"></span>證 示意帳號 ****-***</div>`; }
 function inWatch(s){ return Object.values(S.watch).some(l=>l.includes(s)); }
 
-/* 陪伴角色「小芽」（原創）：從存錢硬幣長出的嫩芽 */
-function sprout(sz,mood='happy'){
+/* 陪伴角色：三位 IP 候選（原創示意造型，正式造型待設計完稿） */
+const IPS={
+ armo:{name:'元小甲',en:'Armo',sp:'台灣穿山甲',job:'讓你安心',solve:'不敢',role:'可靠的守護者',ratio:'可愛 70｜酷帥 30',duty:'模擬交易、風險評估、指標計算、交易筆記',quote:'先在模擬盤試一次吧，虧了也不痛，學到的都是真的。',why:'遇到危險會捲成球、用鱗甲保護自己，對應風險管理；也是台灣保育動物，象徵守護與長期投資。'},
+ lumi:{name:'元小六',en:'Lumi',sp:'六角恐龍（墨西哥鈍口螈）',job:'教你懂',solve:'不會',role:'溫暖的老師',ratio:'可愛 60｜酷帥 40',duty:'AI Chatbot、學習地圖、新手導引',quote:'零股就是不到一張的股票，像買一顆蘋果，不用整箱買喔！',why:'以再生能力聞名，比喻「不懂沒關係，隨時重新學」；天生帶著微笑，親切療癒。'},
+ skye:{name:'元小鵲',en:'Skye',sp:'台灣藍鵲',job:'推你動',solve:'不想',role:'有活力的教練',ratio:'可愛 45｜酷帥 55',duty:'新手任務、重要交易提醒、ETF 介紹',quote:'今天的任務只要 3 分鐘：看懂一檔 ETF 在買什麼！',why:'台灣特有種，深藍羽毛就是品牌藍；活潑、會合作、有行動力，專治「算了，不買了」。'},
+};
+function ipName(){ return IPS[S.ip].name; }
+function face(mood,ey=66,dark='#2a2a38'){ // 共用表情
   const eyes = mood==='cheer'
-    ? '<path d="M33 64 q5 -6 10 0" stroke="#3a2a1a" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M57 64 q5 -6 10 0" stroke="#3a2a1a" stroke-width="3.2" fill="none" stroke-linecap="round"/>'
+    ? `<path d="M35 ${ey} q5 -6 10 0" stroke="${dark}" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M55 ${ey} q5 -6 10 0" stroke="${dark}" stroke-width="3.2" fill="none" stroke-linecap="round"/>`
     : mood==='think'
-    ? '<circle cx="39" cy="63" r="4.5" fill="#3a2a1a"/><circle cx="62" cy="63" r="4.5" fill="#3a2a1a"/><circle cx="40.5" cy="61.5" r="1.4" fill="#fff"/><circle cx="63.5" cy="61.5" r="1.4" fill="#fff"/>'
-    : '<circle cx="39" cy="64" r="5" fill="#3a2a1a"/><circle cx="61" cy="64" r="5" fill="#3a2a1a"/><circle cx="40.6" cy="62.3" r="1.6" fill="#fff"/><circle cx="62.6" cy="62.3" r="1.6" fill="#fff"/>';
-  const mouth = mood==='cheer' ? '<path d="M40 76 Q50 92 60 76 Z" fill="#8a3b1f"/><path d="M44 81 Q50 86 56 81" fill="#e86b5a"/>'
-    : mood==='think' ? '<ellipse cx="50" cy="79" rx="3.6" ry="3" fill="#8a3b1f"/>'
-    : '<path d="M41 76 Q50 85 59 76" stroke="#8a3b1f" stroke-width="3.2" fill="none" stroke-linecap="round"/>';
-  const arms = mood==='cheer' ? '<path d="M17 66 L6 50" stroke="#e0a024" stroke-width="7" stroke-linecap="round"/><path d="M83 66 L94 50" stroke="#e0a024" stroke-width="7" stroke-linecap="round"/><path d="M4 40 l3 6 l6 -1 l-5 4 l2 6 l-5 -4 l-5 3 l2 -6 l-5 -4 l6 1z" fill="#ffd34d"/>' : '';
-  return `<svg viewBox="0 0 100 110" width="${sz}" height="${Math.round(sz*1.1)}" aria-label="陪伴角色小芽" role="img" style="flex:none;overflow:visible">${arms}
-  <path d="M50 34 C46 24 47 18 50 12" stroke="#3f9a5c" stroke-width="5" fill="none" stroke-linecap="round"/>
-  <path d="M50 18 C38 2 18 6 16 18 C28 28 42 26 50 18Z" fill="#4fae6c"/><path d="M50 16 C62 -2 86 2 88 14 C76 26 60 26 50 16Z" fill="#66c283"/>
-  <ellipse cx="50" cy="70" rx="35" ry="33" fill="#f2b73a"/><ellipse cx="50" cy="70" rx="27" ry="25.5" fill="none" stroke="#e09d1f" stroke-width="2.5"/><ellipse cx="50" cy="82" rx="18" ry="12" fill="#f9d27a"/>
-  ${eyes}<circle cx="30" cy="74" r="4.5" fill="#f59a85" opacity=".75"/><circle cx="70" cy="74" r="4.5" fill="#f59a85" opacity=".75"/>${mouth}</svg>`;
+    ? `<circle cx="40" cy="${ey-1}" r="4.5" fill="${dark}"/><circle cx="60" cy="${ey-1}" r="4.5" fill="${dark}"/><circle cx="41.5" cy="${ey-2.8}" r="1.4" fill="#fff"/><circle cx="61.5" cy="${ey-2.8}" r="1.4" fill="#fff"/>`
+    : `<circle cx="40" cy="${ey}" r="5" fill="${dark}"/><circle cx="60" cy="${ey}" r="5" fill="${dark}"/><circle cx="41.6" cy="${ey-1.8}" r="1.6" fill="#fff"/><circle cx="61.6" cy="${ey-1.8}" r="1.6" fill="#fff"/>`;
+  return eyes; }
+function star(){ return '<path d="M4 46 l3 6 l6 -1 l-5 4 l2 6 l-5 -4 l-5 3 l2 -6 l-5 -4 l6 1z" fill="#ffd34d"/>'; }
+const badge=(x,y)=>`<g transform="translate(${x} ${y})"><path d="M0 -8 L8 -5 L8 2 C8 7 4 10 0 12 C-4 10 -8 7 -8 2 L-8 -5Z" fill="#fff" stroke="#1f4f8c" stroke-width="1.6"/><path d="M-3.5 1.5 l2.5 2.5 l5 -5.5" stroke="#2f8f5c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+function mascot(kind,sz,mood='happy'){
+  const W=`width="${sz}" height="${Math.round(sz*1.1)}" viewBox="0 0 100 110" role="img" style="flex:none;overflow:visible"`;
+  const cheer=mood==='cheer';
+  if(kind==='lumi'){ // 六角恐龍：粉色圓臉、藍色發光鰓、藍圍巾
+    const gill=(x1,y1,x2,y2)=>`<path d="M${x1} ${y1} L${x2} ${y2}" stroke="#3a7be0" stroke-width="4" stroke-linecap="round"/><circle cx="${x2}" cy="${y2}" r="3.2" fill="#8fd3ff" stroke="#3a7be0" stroke-width="1.5"/>`;
+    const mouth=cheer?'<path d="M38 80 Q50 94 62 80 Z" fill="#c2405a"/>':mood==='think'?'<ellipse cx="50" cy="82" rx="3" ry="2.4" fill="#c2405a"/>':'<path d="M36 79 Q50 90 64 79" stroke="#c2405a" stroke-width="3" fill="none" stroke-linecap="round"/>';
+    return `<svg ${W} aria-label="${IPS.lumi.name}（${IPS.lumi.sp}）">${cheer?star():''}
+    ${gill(24,52,8,40)}${gill(22,62,4,60)}${gill(24,72,8,82)}${gill(76,52,92,40)}${gill(78,62,96,60)}${gill(76,72,92,82)}
+    ${cheer?'<path d="M24 90 L12 74" stroke="#f3a9bb" stroke-width="8" stroke-linecap="round"/><path d="M76 90 L88 74" stroke="#f3a9bb" stroke-width="8" stroke-linecap="round"/>':'<ellipse cx="24" cy="98" rx="7" ry="5" fill="#f3a9bb"/><ellipse cx="76" cy="98" rx="7" ry="5" fill="#f3a9bb"/>'}
+    <ellipse cx="50" cy="66" rx="30" ry="28" fill="#f8c9d4" stroke="#e39aae" stroke-width="1.6"/>
+    <ellipse cx="50" cy="100" rx="20" ry="9" fill="#f8c9d4" stroke="#e39aae" stroke-width="1.6"/>
+    <path d="M28 90 Q50 100 72 90 L72 96 Q50 106 28 96Z" fill="#306bb7"/>${badge(62,97)}
+    ${face(mood,64)}<circle cx="31" cy="74" r="4.5" fill="#f37f98" opacity=".6"/><circle cx="69" cy="74" r="4.5" fill="#f37f98" opacity=".6"/>${mouth}</svg>`; }
+  if(kind==='skye'){ // 台灣藍鵲：深色頭、白臉頰、紅嘴、上揚長尾羽、叼任務卡
+    const beak=cheer?'<path d="M44 78 L56 78 L50 86Z" fill="#e0552b"/><path d="M45 88 L55 88 L50 93Z" fill="#c8431d"/>':'<path d="M44 78 L56 78 L50 90Z" fill="#e0552b"/>';
+    return `<svg ${W} aria-label="${IPS.skye.name}（${IPS.skye.sp}）">${cheer?star():''}
+    <path d="M70 92 C82 78 88 58 98 36" stroke="#2c5fb8" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M93 42 L98 36 L99 45" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M64 96 C76 86 82 70 90 54" stroke="#3a74d0" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <ellipse cx="50" cy="90" rx="26" ry="18" fill="#2c5fb8" stroke="#1f4f8c" stroke-width="1.6"/>
+    ${cheer?'<path d="M26 84 L12 66" stroke="#2c5fb8" stroke-width="9" stroke-linecap="round"/><path d="M74 84 L86 68" stroke="#2c5fb8" stroke-width="9" stroke-linecap="round"/>':''}
+    <circle cx="50" cy="62" r="28" fill="#1f2a44"/><path d="M50 34 C46 26 52 22 56 28 C58 22 66 24 62 34Z" fill="#1f2a44"/>
+    <ellipse cx="40" cy="63" rx="9" ry="9.5" fill="#fff"/><ellipse cx="60" cy="63" rx="9" ry="9.5" fill="#fff"/>
+    ${face(mood,64,'#1f2a44')}<path d="M32 51 L46 54" stroke="#8fb7ff" stroke-width="2.4" stroke-linecap="round"/><path d="M68 51 L54 54" stroke="#8fb7ff" stroke-width="2.4" stroke-linecap="round"/>
+    ${mood==='happy'?'<rect x="54" y="82" width="16" height="11" rx="2" fill="#fff8e1" stroke="#e8952a" stroke-width="1.5" transform="rotate(-12 62 87)"/><path d="M57 85 l5 3 l5 -4" stroke="#e8952a" stroke-width="1.3" fill="none" transform="rotate(-12 62 87)"/>':''}
+    ${beak}${badge(36,96)}</svg>`; }
+  // armo：台灣穿山甲（藍色圓潤鱗片、奶油色臉、盾牌徽章）
+  const mouth=cheer?'<path d="M44 86 Q50 95 56 86 Z" fill="#8a3b1f"/>':mood==='think'?'<ellipse cx="50" cy="88" rx="2.6" ry="2.2" fill="#8a3b1f"/>':'<path d="M45 87 Q50 92 55 87" stroke="#8a3b1f" stroke-width="2.6" fill="none" stroke-linecap="round"/>';
+  const sc=(x,y,w)=>`<path d="M${x} ${y} q${w/2} ${-w*0.9} ${w} 0 q${-w/2} ${w*0.35} ${-w} 0z" fill="#5b93d9" stroke="#1f4f8c" stroke-width="1.6" stroke-linejoin="round"/>`;
+  const scales=[sc(36,22,14),sc(50,22,14),sc(29,32,14),sc(43,31,14),sc(57,32,14),sc(22,43,14),sc(36,41,14),sc(50,41,14),sc(64,43,14),sc(18,54,13),sc(69,54,13)].join('');
+  const arms=cheer?'<path d="M20 74 L9 58" stroke="#2f6cc0" stroke-width="8" stroke-linecap="round"/><path d="M80 74 L91 58" stroke="#2f6cc0" stroke-width="8" stroke-linecap="round"/>':'<ellipse cx="22" cy="90" rx="7" ry="5" fill="#2f6cc0"/>';
+  return `<svg ${W} aria-label="${IPS.armo.name}（${IPS.armo.sp}）">${cheer?star():''}
+  <path d="M80 92 C96 90 100 74 92 66 C88 62 82 66 86 72 C89 78 84 84 76 84Z" fill="#3f7fd0" stroke="#1f4f8c" stroke-width="1.6"/>
+  ${arms}<ellipse cx="50" cy="66" rx="34" ry="36" fill="#2f6cc0" stroke="#1f4f8c" stroke-width="1.6"/>${scales}
+  <path d="M28 66 C28 54 38 50 50 50 C62 50 72 54 72 66 C72 84 62 96 50 96 C38 96 28 84 28 66Z" fill="#fbe9c8"/>
+  <ellipse cx="50" cy="82" rx="8" ry="6" fill="#f2d3a2"/><ellipse cx="50" cy="79" rx="3.6" ry="2.4" fill="#5a3a22"/>
+  ${face(mood,66,'#3a2516')}<circle cx="33" cy="76" r="4" fill="#f59a85" opacity=".7"/><circle cx="67" cy="76" r="4" fill="#f59a85" opacity=".7"/>${mouth}${badge(78,92)}</svg>`;
 }
+function sprout(sz,mood='happy'){ return mascot(S.ip,sz,mood); }
 function say(text,mood){ return `<div class="say">${sprout(64,mood)}<div class="bubble">${text}</div></div>`; }
 function ring(v,max,sz=44){ const r=sz/2-4, c=2*Math.PI*r, p=Math.min(1,v/max); return `<svg width="${sz}" height="${sz}" viewBox="0 0 ${sz} ${sz}" aria-label="每日目標 ${v}/${max} XP" role="img"><circle cx="${sz/2}" cy="${sz/2}" r="${r}" fill="none" stroke="rgba(0,0,0,.1)" stroke-width="5"/><circle cx="${sz/2}" cy="${sz/2}" r="${r}" fill="none" stroke="#e8952a" stroke-width="5" stroke-linecap="round" stroke-dasharray="${c*p} ${c}" transform="rotate(-90 ${sz/2} ${sz/2})"/></svg>`; }
 
@@ -538,7 +628,7 @@ const SCR = {};
 function nextTask(){
   if(!S.done.includes('e1')) return {t:'先上一堂 3 分鐘 ETF 短課',d:'看懂 ETF 是什麼，答完小測驗就能比較兩檔 ETF',btn:'開始短課',a:'data-act="startLesson" data-id="e1"'};
   if(!S.compared) return {t:'比較兩檔 ETF',d:'看它們怎麼選股、買了哪些公司、有什麼風險',btn:'去比較',a:'data-go="compare"'};
-  if(!S.tried) return {t:'試算一筆投入金額',d:'輸入想投入的金額，看看跌 10% 時帳面剩多少',btn:'去試算',a:'data-go="product" data-sym="'+S.cmp[0]+'"'};
+  if(!S.tried) return {t:'試算一筆投入金額',d:'輸入想投入的金額，看看跌 10% 時帳面剩多少',btn:'到體驗區試算',a:'data-go="calcp" data-sym="'+S.cmp[0]+'"'};
   if(!S.dcas.length&&!S.orders.length) return {t:'設定第一筆定期定額，或試下一筆零股',d:'送出前會用白話再確認一次股數、價格與費用',btn:'設定定期定額',a:'data-act="openDca"'};
   if(!S.reviewed) return {t:'回到庫存，看看當初的理由',d:'持有後可以查看買進理由，並留下回顧',btn:'看庫存',a:'data-act="tradeSub" data-v="inv"'};
   return null;
@@ -546,7 +636,7 @@ function nextTask(){
 SCR.home = () => {
   const tot=total(), c=cost(), tc=todayChange(); const m=v=>S.showAmt?v:'<span class="mask"><i>$</i><i>$</i><i>$</i></span>';
   const nl=nextLesson(), tk=nextTask(), all=ALL.filter(l=>!l.soon), n=all.filter(l=>S.done.includes(l.id)).length;
-  return {top:`<div class="hbar"><button class="avatar" data-act="toast" data-t="會員中心（原型未製作）"><i></i></button><button class="mode" data-act="toast" data-t="原型示範簡易模式；可一鍵切換專業模式"><span>簡易<i></i></span></button><span class="sp"></span><button class="ib" data-act="toast" data-t="點數（原型未製作）">${IC.coin}</button><button class="ib" data-go="help" aria-label="客服">${IC.head}</button><button class="ib" data-go="search" aria-label="搜尋">${IC.search}</button></div>`,
+  return {top:`<div class="hbar"><button class="avatar" data-act="toast" data-t="會員中心（原型未製作）"><i></i></button><button class="mode" data-act="toast" data-t="原型示範簡易模式；可一鍵切換專業模式"><span>簡易<i></i></span></button><span class="sp"></span><button class="ib expbtn" data-go="exp" aria-label="體驗區">${IC.coin}${S.today<S.goal?'<i class="dot"></i>':''}<span class="explab">體驗區</span></button><button class="ib" data-go="help" aria-label="客服">${IC.head}</button><button class="ib" data-go="search" aria-label="搜尋">${IC.search}</button></div>`,
   body:`
   <div class="card" style="padding:0">
     <div class="row" style="padding:14px 16px 12px;border-bottom:1px solid var(--hair)">${acctRow()}<button class="pillbtn" data-act="toast" data-t="原型僅一個示意帳戶">切換帳戶</button></div>
@@ -557,9 +647,6 @@ SCR.home = () => {
       ${S.guide?`<button class="nw" style="margin-top:10px;width:100%;border-radius:12px;background:#fffaf2;padding:8px 10px;font:inherit;font-size:13.5px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;color:var(--a-ink)" data-go="why"><span>今日 <b class="num ${cls(tc)}">${tc>=0?'+':''}${fmt(tc)}</b> 元，為什麼變了？${NEW}</span><span>›</span></button>`:''}
     </div></div>
   <div class="ticker"><span>${INDEX}　　櫃買指數 312.45 ▲9.12 (3.01%)　　${INDEX}</span></div>
-  ${tk&&!S.taskHidden&&S.guide?`<div class="card nw" style="background:#fffaf2"><div class="row"><span class="tiny" style="font-weight:700;color:var(--new)">下一步 ${NEW}</span><button class="xbtn" data-act="hideTask" aria-label="關閉任務卡">✕</button></div>
-    <div class="task1">${sprout(48,'happy')}<div style="flex:1"><b style="font-size:15.5px">${tk.t}</b><div class="sub">${tk.d}</div></div></div>
-    <button class="btn" style="margin-top:8px" ${tk.a}>${tk.btn}</button></div>`:''}
   <div class="sec">常用功能 <span style="font-size:20px;color:#55565f">✎</span></div>
   <div class="tiles">
     <button class="tile" data-act="openDca"><span class="ic">🐷</span>定期定額</button>
@@ -567,13 +654,7 @@ SCR.home = () => {
     <button class="tile" data-act="tradeSub" data-v="orders"><span class="ic">📋</span>委託</button>
     <button class="tile" data-act="toast" data-t="CMA／銀行餘額（原型未製作）"><span class="ic">🏦</span>CMA/<br>銀行餘額</button>
   </div>
-  <div class="sec">體驗區 ${NEW}</div>
-  <div class="card nw" style="background:#fffaf2">
-    <div class="row" style="justify-content:flex-start;gap:12px">${sprout(56,'happy')}<div style="flex:1"><div class="row"><b style="font-size:15.5px">🎓 新手學堂</b><span class="pill w">🔥 ${S.streak} 天</span></div>
-      <div class="row" style="margin-top:4px"><span class="sub">學習進度 ${n}/${all.length} 關</span><span class="tiny">今日 ${S.today}/${S.goal} XP</span></div><div class="prog" style="margin:4px 0"><i style="width:${n/all.length*100}%"></i></div>
-      <div class="tiny">${nl?'下一關：'+nl.unit.title+'・'+nl.t:'新手關卡都完成了'}</div><button class="linkb" data-go="rewards">🎟️ 抵用金 ${fmt(S.credit)} 元・學習點 ${S.pts}/100 ›</button></div></div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px"><button class="btn ghost" data-go="learn">學習路徑</button>${nl?`<button class="btn" data-act="startLesson" data-id="${nl.id}">繼續學習</button>`:`<button class="btn" data-go="compare">ETF 比較</button>`}</div>
-  </div>
+  <button class="votebanner nw" data-go="vote"><span style="display:flex">${mascot('lumi',38)}${mascot('skye',38)}${mascot('armo',38)}</span><span style="flex:1;text-align:left"><b>🗳️ IP 票選：你最需要哪一種陪伴？ ${NEW}</b><br><span class="tiny">${S.myVote?'你已投給 '+IPS[S.myVote].name+'，看看目前結果':'三位候選角色，選出你的投資夥伴'}</span></span><span>›</span></button>
   ${S.orders.some(o=>o.status==='pending')?`<button class="card nw" style="text-align:left;cursor:pointer;font:inherit;color:inherit;background:#fffaf2" data-act="openOrder"><b>你有 ${S.orders.filter(o=>o.status==='pending').length} 筆委託還在等成交${NEW}</b><br><span class="sub">點這裡看狀態，或取消委託</span></button>`:''}
   <div class="sec">報價速覽</div>
   <div class="tabs">${['自選/庫存','熱門','排行','熱門ETF'].map(t=>`<button class="${S.homeTab===t?'on':''}" data-act="homeTab" data-v="${t}">${t}</button>`).join('')}</div>
@@ -653,9 +734,9 @@ SCR.product = ({sym='0056'}) => { const x=P[sym]; const pos=Math.max(0,Math.min(
   <div class="nw" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;border-radius:14px;padding:6px;background:#fffaf2">
     <button class="btn sm line" style="width:100%" data-act="addWatch" data-sym="${sym}">${inWatch(sym)?'★ 已在自選':'☆ 加入自選'}</button>
     <button class="btn sm line" style="width:100%" data-act="later" data-sym="${sym}">🕒 稍後再看</button>
-    <button class="btn sm line" style="width:100%" data-act="toast" data-t="模擬練習將在下一階段開放">🧪 先模擬練習</button></div>
+    <button class="btn sm line" style="width:100%" data-go="sim" data-sym="${sym}">🧪 先模擬練習</button></div>
   ${x.etf?label(sym):`<div class="card"><h3>股利資訊</h3><div class="kv" style="margin-top:6px"><span class="k">近 5 年平均股利</span><span>${x.avgDiv}</span><span class="k">平均填息天數</span><span>${x.fill}</span><span class="k">殖利率</span><span>${x.yield}</span></div><p class="tiny" style="margin:6px 0 0">現有簡易模式已有的資訊（數值示意）</p></div>${peers(sym)}`}
-  ${calcBox(sym)}
+  <button class="card nw" style="background:#fffaf2;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;justify-content:space-between;align-items:center" data-go="calcp" data-sym="${sym}"><span><b>📉 買之前，先試算跌幅 ${NEW}</b><br><span class="sub">到體驗區輸入投入金額，看看下跌時帳面剩多少</span></span><span>›</span></button>
   ${S.guide?`<div class="card"><div class="row"><h3>現在的價格在哪裡？</h3><span class="pill">${pos<34?'區間偏低':pos<67?'區間中段':'區間偏高'}</span></div><div class="range" style="margin:14px 0 6px"><i style="left:calc(${pos}% - 2px)"></i></div><div class="row tiny num"><span>近 1 年最低 ${x.low}</span><span>最高 ${x.high}</span></div></div>`:''}
   <div class="book"><table><tr><th>委買量</th><th>買價</th><th>賣價</th><th>委賣量</th></tr>${book(x)}</table></div>`};
 };
@@ -692,7 +773,7 @@ function orderView(){ if(!S.order) S.order=newOrder('0056');
   <div class="livebuy nw" aria-live="polite">你正在買進 <b>${fmt(c.shares)} 股</b>${o.mode==='board'?`（${fmt(o.qty)} 張）`:''}・${MODEN[o.mode].replace(' ROD','')}<br><span class="sub">${fmt(c.shares)} 股 × 每股${o.ptype==='limit'?'最高 '+o.price.toFixed(2):'市價約 '+x.price.toFixed(2)} 元 ≈ ${fmt(c.amt)} 元，另加手續費約 ${fmt(c.fee)} 元</span> ${NEW}</div>
   ${o.switched?`<div class="warn">已切換為<b>${o.switched}</b>：${o.switched==='整股'?'數量單位變成「張」，1 張 = 1,000 股':'數量單位變成「股」'}，數量已重設，請重新確認。</div>`:''}
   ${o.mode==='board'?`<div class="warn">注意：<b>${fmt(o.qty)} 張 = ${fmt(c.shares)} 股</b>，約 <b>${fmt(c.amt)} 元</b>。只想買幾十股，請切到「零股」。</div>`:''}
-  ${g?`<div class="explain nw">${modeExp[o.mode]} ${o.ptype==='limit'?'價格欄是<b>限價</b>：你願意付的最高價，價格沒到會排隊等。':'<b>市價</b>：照當下價格成交，可能比看到的高一點。'} <button class="chip" style="padding:0 8px;font-size:12px" data-act="ask" data-q="${o.mode==='board'?'整股跟零股差在哪？':'盤中零股是什麼？'}">問小芽</button></div>
+  ${g?`<div class="explain nw">${modeExp[o.mode]} ${o.ptype==='limit'?'價格欄是<b>限價</b>：你願意付的最高價，價格沒到會排隊等。':'<b>市價</b>：照當下價格成交，可能比看到的高一點。'} <button class="chip" style="padding:0 8px;font-size:12px" data-act="ask" data-q="${o.mode==='board'?'整股跟零股差在哪？':'盤中零股是什麼？'}">問⟦IP⟧</button></div>
   ${o.mode!=='board'?`<div class="chips">${[10,50,100,270].map(v=>`<button class="chip ${o.qty===v?'on':''}" data-act="qset" data-v="${v}">${v} 股</button>`).join('')}</div>`:''}`:''}
   <div class="card"><div class="kv num"><span class="k">股票金額</span><span>${fmt(c.amt)} 元</span><span class="k">手續費（示意）</span><span>${fmt(c.fee)} 元</span>${c.disc?`<span class="k" style="color:var(--new)">學習獎勵抵用金</span><span style="color:var(--new)">−${fmt(c.disc)} 元</span>`:''}<b>成交後 ${SETTLE} 扣款約</b><b>${fmt(c.totalPay)} 元</b></div>
     <div class="${short?'bad':'ok'}" style="margin-top:8px">${short?`交割帳戶餘額 ${fmt(BAL)} 元，還差 <b>${fmt(c.totalPay-BAL)} 元</b>。扣款日前沒補足會<b>違約交割</b>。`:`交割帳戶餘額 ${fmt(BAL)} 元，足夠。`}</div>
@@ -720,7 +801,7 @@ function invView(){ const tot=total(), c=cost(), tc=todayChange(), seg=S.invSeg;
     <div class="stat"><div><div class="k">總成本 (TWD)</div><div class="v num">${fmt(c)}</div></div><div><div class="k">總報酬</div><div class="v num ${cls(tot-c)}">${tot-c>=0?'+':''}${fmt(tot-c)}<br><span style="font-size:15px">(${((tot-c)/c*100).toFixed(2)}%)</span></div></div></div>
     <button class="nw" style="margin-top:10px;width:100%;border-radius:12px;background:#fffaf2;padding:8px 10px;font:inherit;font-size:13.5px;cursor:pointer;display:flex;justify-content:space-between;color:var(--a-ink)" data-go="why"><span>今日 <b class="num ${cls(tc)}">${tc>=0?'+':''}${fmt(tc)}</b> 元，報酬怎麼算、為什麼變了？${NEW}</span><span>›</span></button></div>
     <div style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--hair)"><button style="border:0;background:none;font:inherit;color:var(--blue);padding:12px;font-size:15px;cursor:pointer" data-act="toast" data-t="除權息總覽（現有功能）">🗒 除權息總覽</button><button style="border:0;border-left:1px solid var(--hair);background:none;font:inherit;color:var(--blue);padding:12px;font-size:15px;cursor:pointer" data-act="toast" data-t="CMA／銀行餘額（現有功能）">🗒 CMA/銀行餘額</button></div></div>
-  ${S.guide?`<p class="tiny nw" style="margin:0;border-radius:8px;padding:4px 8px;background:#fffaf2">${NEW} 點任一檔持股，可以看到當初的買進理由並留下回顧</p>`:''}
+  <button class="card nw" style="background:#fffaf2;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;justify-content:space-between;align-items:center" data-go="reasons"><span><b>📝 我的投資理由 ${NEW}</b><br><span class="sub">一次看每檔買了什麼、當時為什麼買</span></span><span>›</span></button>
   <div class="tblcard"><table class="qt"><tr><th>名稱</th><th>市價<br>均價</th><th>股數<br>可下單數</th><th>損益</th></tr>
   ${Object.keys(S.holdings).map(s=>{const h=S.holdings[s],x=P[s],pl=(x.price-h.cost)*h.qty, hasR=S.trades.some(t=>t.sym===s&&t.reason);return `<tr class="clk" data-go="holding" data-sym="${s}"><td class="nm"><b>${x.name}</b><span style="color:var(--blue)">現股</span>${hasR?'<span class="badge" style="margin-left:4px">有理由</span>':''}</td><td class="num">${x.price.toFixed(2)}<br>${h.cost.toFixed(2)}</td><td class="num">${fmt(h.qty)}<br>${fmt(h.qty)}</td><td class="num ${cls(pl)}">${pl>=0?'+':''}${fmt(pl)}<br>${pctTxt((x.price-h.cost)/h.cost*100)}</td></tr>`}).join('')}</table></div>
   <div class="card"><div class="row"><b>注意事項</b><span>⌃</span></div></div>`}`; }
@@ -738,6 +819,7 @@ SCR.holding = ({sym='0050'}) => { const h=S.holdings[sym], x=P[sym]; if(!h) retu
     <textarea class="txt" style="margin-top:6px;min-height:64px" maxlength="200" placeholder="寫幾句給未來的自己（選填）" data-input="rvtxt" aria-label="回顧內容">${esc(d.txt)}</textarea>
     <button class="btn" style="margin-top:8px" data-act="saveRv" data-sym="${sym}" ${d.tag||d.txt?'':'disabled'}>儲存回顧</button>
     ${rv.map(r=>`<div class="reason" style="margin-top:6px"><span class="tiny">${r.d}</span><b>${r.tag||''}</b>${r.txt?`<span>${esc(r.txt)}</span>`:''}</div>`).join('')}</div>
+  <button class="btn ghost" data-go="reasons">看全部的投資理由</button>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><button class="btn line" data-go="product" data-sym="${sym}">商品資訊</button><button class="btn" data-act="buy" data-sym="${sym}">買進</button></div>`};
 };
 
@@ -775,7 +857,7 @@ SCR.why = () => { const tc=todayChange(); const parts=Object.keys(S.holdings).ma
   <div class="card nw" style="background:#fffaf2"><span class="sub">今日庫存變化（示意）${NEW}</span><div class="big num ${cls(tc)}">${tc>=0?'+':''}${fmt(tc)} 元</div></div>
   <div class="card"><h3>變動來自哪裡</h3>${parts.map(([s,v])=>`<button class="li" data-go="holding" data-sym="${s}"><span class="mid"><b>${P[s].name}</b><span>今天 ${pctTxt(P[s].chg)}・占你資產 ${(hv(s)/total()*100).toFixed(0)}%</span></span><span class="num ${cls(v)}">${v>=0?'+':''}${fmt(v)}</span></button>`).join('')}</div>
   <div class="explain"><b>基本報酬</b>＝（現價 − 平均成本）× 股數。一天的漲跌多半是市場整體波動；今天大盤上漲約 2.5%，市值型 ETF 跟著漲，兆豐金逆勢下跌。除息當天股價會先扣掉股利，帳面看起來會變少。</div>
-  <button class="btn ghost" data-act="ask" data-q="除息是什麼？">除息是什麼？問小芽</button>`};
+  <button class="btn ghost" data-act="ask" data-q="除息是什麼？">除息是什麼？問⟦IP⟧</button>`};
 };
 
 /* ----- 定期定額：照現有流程，介面清楚，設定後接上首次扣款結果 ----- */
@@ -813,15 +895,153 @@ SCR.dcaDetail = () => ({back:true,title:'定期定額明細', body:`
 SCR.service = () => ({top:`<div class="ptitle"><h2>服務</h2></div>`, body:`
   <div class="sec">交易服務</div>
   <div class="svcgrid">${[['🐷','定期定額','openDca'],['🗳️','抽籤/競拍'],['📋','委託查詢','orders'],['🔔','警示設定'],['🔁','雙向借券'],['💳','股票借貸'],['🏦','CMA/銀行'],['📄','帳務查詢']].map(([i,t,a])=>`<button class="tile" ${a==='openDca'?'data-act="openDca"':a==='orders'?'data-act="tradeSub" data-v="orders"':`data-act="toast" data-t="${t}（原型未製作）"`}><span class="ic">${i}</span>${t}</button>`).join('')}</div>
+  <div class="sec">新手專區</div>
+  <div class="svcgrid"><button class="tile nw" data-act="tourStart" data-deck="intro"><span class="badge">新增</span><span class="ic">📘</span>新手秘笈</button><button class="tile nw" data-go="guides"><span class="badge">新增</span><span class="ic">📱</span>APP<br>操作教學</button><button class="tile nw" data-go="reasons"><span class="badge">新增</span><span class="ic">📝</span>我的<br>投資理由</button><button class="tile nw" data-go="exp"><span class="badge">新增</span><span class="ic">🪙</span>體驗區</button><button class="tile nw" data-go="vote"><span class="badge">新增</span><span class="ic">🗳️</span>IP 票選</button></div>
   <div class="sec">偏好設定</div>
   <div class="card nw" style="background:#fffaf2">
-    <div class="prefrow"><span><b>新手輔助 ${NEW}</b><br><span class="sub">名詞解釋、操作提示、小芽情境求助。關閉後會收起教學與主動提示，但股數、金額、費用和必要提醒會保留。</span></span><button class="sw ${S.guide?'on':''}" data-act="guide" aria-label="新手輔助開關"></button></div>
+    <div class="prefrow"><span><b>新手輔助 ${NEW}</b><br><span class="sub">名詞解釋、操作提示、⟦IP⟧情境求助。關閉後會收起教學與主動提示，但股數、金額、費用和必要提醒會保留。</span></span><button class="sw ${S.guide?'on':''}" data-act="guide" aria-label="新手輔助開關"></button></div>
     <div class="prefrow"><span><b>學習提醒</b><br><span class="sub">每天盤後 20:00 提醒一次</span></span><button class="sw ${S.remind?'on':''}" data-act="remind" aria-label="學習提醒開關"></button></div></div>
   <div class="sec">協助</div>
   <div class="svcgrid"><button class="tile" data-act="toast" data-t="線上客服（現有功能）"><span class="ic">🎧</span>線上客服</button></div>`});
+/* ----- 體驗區（右上角小錢幣）：學習與模擬都放這裡，和真實交易分開 ----- */
+const SIM_LIST=['0050','0056','00878','006208','2412'];
+function expNote(){ return `<div class="expnote">🧪 這裡是<b>學習與模擬體驗</b>：使用虛擬資金、不會真的下單，內容也不是投資建議。</div>`; }
+SCR.exp = () => { const tk=nextTask(); const nl=nextLesson(), all=ALL.filter(l=>!l.soon), n=all.filter(l=>S.done.includes(l.id)).length; const sv=simValue();
+  return {back:true,title:'體驗區', body:`
+  <div class="nw" style="border-radius:16px;padding:10px;background:#fffaf2;display:flex;flex-direction:column;gap:12px"><div class="tiny" style="text-align:right">${NEW}</div>
+  ${expNote()}
+  ${tk&&!S.taskHidden?`<div class="card nw" style="background:#fffaf2"><div class="row"><span class="tiny" style="font-weight:700;color:var(--new)">下一步 ${NEW}</span><button class="xbtn" data-act="hideTask" aria-label="關閉任務卡">✕</button></div>
+    <div class="task1">${sprout(48,'happy')}<div style="flex:1"><b style="font-size:15.5px">${tk.t}</b><div class="sub">${tk.d}</div></div></div>
+    <button class="btn" style="margin-top:8px" ${tk.a}>${tk.btn}</button></div>`:''}
+  <div class="card">
+    <div class="row" style="justify-content:flex-start;gap:12px">${sprout(56,'happy')}<div style="flex:1"><div class="row"><b style="font-size:16px">🎓 新手學堂</b><span class="pill w">🔥 ${S.streak} 天</span></div>
+      <div class="row" style="margin-top:4px"><span class="sub">學習進度 ${n}/${all.length} 關</span><span class="tiny">今日 ${S.today}/${S.goal} XP</span></div><div class="prog" style="margin:4px 0"><i style="width:${n/all.length*100}%"></i></div>
+      <div class="tiny">${nl?'下一關：'+nl.unit.title+'・'+nl.t:'新手關卡都完成了'}</div></div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px"><button class="btn ghost" data-go="learn">學習路徑</button>${nl?`<button class="btn" data-act="startLesson" data-id="${nl.id}">繼續學習</button>`:`<button class="btn" data-go="learn">複習關卡</button>`}</div></div>
+  <div class="sec" style="margin:2px 2px -4px">模擬練習</div>
+  <div class="expgrid">
+    <button class="expcard" data-go="sim"><span class="ic">🧪</span><b>模擬下單</b><span>用 10 萬虛擬資金練習整股、零股與限價</span><span class="tiny">虛擬資金 ${fmt(S.simCash)} 元</span></button>
+    <button class="expcard" data-go="calcp"><span class="ic">📉</span><b>跌幅試算</b><span>輸入投入金額，看看下跌時帳面剩多少</span></button>
+  </div>
+  <button class="card" style="text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;justify-content:space-between;align-items:center" data-go="rewards"><span><b>🎟️ 我的學習獎勵</b><br><span class="sub">抵用金 ${fmt(S.credit)} 元・學習點 ${S.pts}/100</span></span><span>›</span></button>
+  ${sv.n?`<p class="tiny" style="margin:0;text-align:center">模擬持股 ${sv.n} 檔・市值 ${fmt(sv.v)} 元</p>`:''}
+  </div>`};
+};
+function simValue(){ const ks=Object.keys(S.simHold); return {n:ks.length, v:ks.reduce((a,s)=>a+S.simHold[s].qty*P[s].price,0)}; }
+SCR.sim = ({sym}) => { const s=S.simOrder||(S.simOrder={sym:sym||'0056',lot:'零股',qty:50}); if(sym&&!S._simInit){ s.sym=sym; } S._simInit=true; const x=P[s.sym];
+  const sh=s.lot==='整股'?s.qty*1000:s.qty, amt=Math.round(sh*x.price), fee=Math.max(s.lot==='整股'?20:1,Math.round(amt*0.001425)), short=amt+fee>S.simCash;
+  const hold=Object.keys(S.simHold);
+  return {back:true,title:'模擬下單', body:`
+  ${expNote()}
+  <div class="card"><div class="row"><span class="sub">虛擬資金</span><b class="num" style="font-size:20px">${fmt(S.simCash)} 元</b></div></div>
+  <div class="card"><h3>1. 選商品</h3><div class="chips" style="margin-top:8px">${SIM_LIST.map(k=>`<button class="chip ${s.sym===k?'on':''}" data-act="simset" data-k="sym" data-v="${k}">${k} ${P[k].name}</button>`).join('')}</div>
+    <div class="tiny" style="margin-top:6px">現價 ${x.price.toFixed(2)}（示意，以限價 ${x.price.toFixed(2)} 模擬）</div></div>
+  <div class="card"><div class="row"><h3>2. 整股還是零股</h3><span class="lotsw">${['整股','零股'].map(t=>`<button class="${s.lot===t?'on':''}" data-act="simset" data-k="lot" data-v="${t}">${t}</button>`).join('')}</span></div>
+    <div class="stepper" style="margin-top:8px"><button data-act="simqty" data-d="-1" aria-label="減少">−</button><span class="v">${fmt(s.qty)} ${s.lot==='整股'?'張':'股'}</span><button data-act="simqty" data-d="1" aria-label="增加">＋</button></div>
+    ${s.lot==='零股'?`<div class="chips" style="margin-top:8px">${[10,50,100,270].map(v=>`<button class="chip ${s.qty===v?'on':''}" data-act="simset" data-k="qty" data-v="${v}">${v} 股</button>`).join('')}</div>`:''}
+    <div class="livebuy" style="margin-top:8px">你正在模擬買進 <b>${fmt(sh)} 股</b>${s.lot==='整股'?`（${fmt(s.qty)} 張）`:''}<br><span class="sub">${fmt(sh)} 股 × ${x.price.toFixed(2)} 元 ≈ ${fmt(amt)} 元，加手續費約 ${fmt(fee)} 元</span></div>
+    ${s.lot==='整股'?`<div class="warn" style="margin-top:8px">整股 1 張 = 1,000 股，金額比較大，練習時特別注意。</div>`:''}
+    ${short?`<div class="bad" style="margin-top:8px">虛擬資金不夠，真實交易時這樣會<b>違約交割</b>。試著減少數量或改用零股。</div>`:''}</div>
+  <button class="btn" data-act="simBuy" ${short?'disabled':''}>模擬買進</button>
+  ${hold.length?`<div class="card"><h3>模擬持股</h3>${hold.map(k=>`<div class="row" style="padding:6px 0;border-bottom:1px solid var(--hair);font-size:14px"><span>${P[k].name} ${k}</span><span class="num">${fmt(S.simHold[k].qty)} 股・${fmt(S.simHold[k].qty*P[k].price)} 元</span></div>`).join('')}
+    <button class="btn sm line" style="margin-top:8px" data-act="simReset">重設模擬</button></div>`:''}
+  ${S.guide?`<div class="explain">練習熟了，再到「交易 → 下單」用真的帳戶下單；兩邊的畫面欄位一樣。</div>`:''}`};
+};
+SCR.calcp = ({sym}) => { if(sym) S.calcSym=sym; const s=S.calcSym||'0050';
+  return {back:true,title:'跌幅試算', body:`
+  ${expNote()}
+  <div class="card"><h3>試算哪一檔</h3><div class="chips" style="margin-top:8px">${SIM_LIST.map(k=>`<button class="chip ${s===k?'on':''}" data-act="calcSym" data-v="${k}">${k} ${P[k].name}</button>`).join('')}</div></div>
+  ${calcBox(s)}
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><button class="btn line" data-go="product" data-sym="${s}">看商品資訊</button><button class="btn ghost" data-go="sim" data-sym="${s}">模擬下單</button></div>`};
+};
+
+/* ----- 新手秘笈：首次登入的圖卡式介紹＋APP 操作教學 ----- */
+function mock(spot){ // 迷你手機示意圖，spot = 要圈起來的位置
+  const ring={coin:'left:96px;top:12px;width:30px;height:26px',acct:'left:10px;top:44px;width:140px;height:46px',trade:'left:62px;top:190px;width:36px;height:36px',fab:'left:104px;top:160px;width:50px;height:24px',service:'left:112px;top:192px;width:32px;height:30px',inv:'left:10px;top:96px;width:140px;height:58px',why:'left:14px;top:76px;width:132px;height:14px'}[spot]||'display:none';
+  return `<div class="mk" aria-hidden="true"><div class="mk-top"><i class="mk-av"></i><i class="mk-pill"></i><span class="mk-sp"></span><i class="mk-coin">🪙</i><i class="mk-ic"></i><i class="mk-ic"></i></div>
+  <div class="mk-card"><i style="width:60%"></i><i style="width:40%;height:10px"></i><i class="mk-why"></i></div>
+  <div class="mk-card"><i style="width:80%"></i><i style="width:70%"></i><i style="width:50%"></i></div>
+  <div class="mk-fab">⟦IP⟧</div>
+  <div class="mk-nav"><i></i><i></i><b>$</b><i></i><i></i></div>
+  <span class="mk-ring" style="${ring}"></span></div>`; }
+const DECKS={
+ intro:{title:'新手秘笈',cards:[
+  {spot:'acct',h:'首頁：一眼看懂你的帳戶',p:'股票總市值、損益和報酬率都在最上面。點眼睛可以顯示或隱藏金額；看到「為什麼變了？」，點進去就有白話說明。'},
+  {spot:'trade',h:'交易：送出前會用白話確認',p:'中間的 $ 是交易。下單時會即時顯示「你正在買進幾股、約多少錢」，送出前再確認一次股數、價格和費用。'},
+  {spot:'coin',h:'體驗區：學習和模擬都在這',p:'右上角的小錢幣是體驗區。新手學堂、模擬下單、跌幅試算都在裡面，用的是虛擬資金，不會真的下單，也不是投資建議。'},
+  {spot:'fab',h:'看不懂？問⟦IP⟧',p:'右下角的⟦IP⟧可以解釋名詞和操作，不會離開目前的頁面。⟦IP⟧只解釋，不推薦個股。'},
+  {spot:'inv',h:'記下理由，之後一次回顧',p:'下單時可以選填「為什麼買」。到「交易 → 庫存 → 我的投資理由」，就能一次看到每檔買了什麼、當時為什麼買。'},
+  {spot:'service',h:'提示太多？可以隨時關掉',p:'到「服務 → 偏好設定」可以關閉新手輔助；之後想再看這份秘笈或操作教學，也都在服務頁。',last:true}]},
+ g_buy:{title:'怎麼買零股',cards:[
+  {spot:'trade',h:'1. 點中間的 $ 進入交易',p:'選「下單」，再用放大鏡搜尋想買的商品。'},
+  {spot:'trade',h:'2. 切到「零股」，輸入股數',p:'右上角切換整股／零股。零股的單位是「股」，整股是「張」（1 張 = 1,000 股）。'},
+  {spot:'trade',h:'3. 看白話確認再送出',p:'按「買進」後會看到「幾股 × 每股最高多少，約需多少錢」，確認沒問題再送出。',go:['trade','到下單頁']}]},
+ g_dca:{title:'怎麼設定定期定額',cards:[
+  {spot:'acct',h:'1. 首頁常用功能 → 定期定額',p:'選要買哪一檔、每次扣多少、每月幾號扣款。'},
+  {spot:'acct',h:'2. 看清楚第一次扣款時間',p:'設定完成會顯示第一次扣款日和金額，記得前一個營業日把錢留在交割帳戶。',go:['dca','去設定']}]},
+ g_order:{title:'怎麼看委託和取消',cards:[
+  {spot:'trade',h:'1. 交易 → 委託',p:'送出的單會出現在這裡。「委託中」代表還在排隊，「已成交」才是真的買到。'},
+  {spot:'trade',h:'2. 沒成交前都能取消',p:'點進那筆委託，按「取消這筆委託」，看到「已取消」才算完成。',go:['orders','去委託頁']}]},
+ g_reason:{title:'怎麼回顧投資理由',cards:[
+  {spot:'inv',h:'1. 下單時選一個理由',p:'例如存股領息、長期配置，或選「其他」自己寫。'},
+  {spot:'inv',h:'2. 到「我的投資理由」一次看',p:'交易 → 庫存 → 我的投資理由，可以看到每檔買了什麼、當時為什麼買，再點進去留下回顧。',go:['reasons','打開我的投資理由']}]},
+};
+function tourHTML(){ const t=S.tour, dk=DECKS[t.deck], c=dk.cards[t.i], last=t.i===dk.cards.length-1;
+  return `<div class="scrim" style="background:rgba(10,20,30,.55)"></div><div class="tour" role="dialog" aria-label="${dk.title}">
+   <div class="tour-h"><span class="badge">新增</span><b>${dk.title}</b><span class="tiny">${t.i+1} / ${dk.cards.length}</span><button class="tskip" data-act="tourEnd">${last?'關閉':'跳過'}</button></div>
+   <div class="tour-art">${mock(c.spot)}</div>
+   <div class="tour-b"><h3>${c.h}</h3><p>${c.p}</p></div>
+   <div class="tdots">${dk.cards.map((_,k)=>`<i class="${k===t.i?'on':''}"></i>`).join('')}</div>
+   <div class="tour-f">${t.i>0?'<button class="dbtn ghost" data-act="tourPrev">上一張</button>':'<span></span>'}
+    ${last?(t.deck==='intro'?`<button class="dbtn" data-act="tourEnd" data-then="lesson">先上 ETF 短課</button>`:c.go?`<button class="dbtn" data-act="tourEnd" data-then="${c.go[0]}">${c.go[1]}</button>`:'<button class="dbtn" data-act="tourEnd">完成</button>'):'<button class="dbtn" data-act="tourNext">下一張</button>'}</div>
+   ${last&&t.deck==='intro'?'<button class="linkb" style="align-self:center;margin-bottom:12px" data-act="tourEnd">直接開始使用</button>':''}</div>`; }
+function taskPopHTML(){ const tk=nextTask(); if(!tk) return '';
+  return `<div class="scrim" style="background:rgba(10,20,30,.55)" data-act="taskPopClose"></div><div class="tour welcome" role="dialog" aria-label="下一步">
+   <div class="tour-h"><span style="font-weight:700;color:var(--new)">下一步</span><span class="badge">新增</span><span style="flex:1"></span><button class="tskip" data-act="taskPopClose" aria-label="關閉">✕</button></div>
+   <div style="display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:4px 18px 6px">${sprout(96,'cheer')}<h3 style="margin:4px 0 0;font-size:20px">${tk.t}</h3>
+   <p style="margin:0;color:var(--a-sub);font-size:14.5px;line-height:1.7">${tk.d}</p></div>
+   <div class="tour-f" style="flex-direction:column"><button class="dbtn" data-act="taskPopGo">${tk.btn}</button><button class="dbtn ghost" data-act="taskPopClose">稍後再說</button></div></div>`; }
+function welcomeHTML(){ return `<div class="scrim" style="background:rgba(10,20,30,.55)"></div><div class="tour welcome" role="dialog" aria-label="歡迎">
+   <div style="display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:22px 18px 6px">${sprout(96,'cheer')}<h3 style="margin:4px 0 0;font-size:21px">歡迎使用投資先生</h3>
+   <p style="margin:0;color:var(--a-sub);font-size:14.5px;line-height:1.7">第一次使用嗎？花 1 分鐘看 6 張圖卡，<br>知道每個功能在哪裡、怎麼用。</p></div>
+   <div class="tour-f" style="flex-direction:column"><button class="dbtn" data-act="tourStart" data-deck="intro">打開新手秘笈</button><button class="dbtn ghost" data-act="tourEnd">先跳過，之後在服務頁看</button></div></div>`; }
+SCR.guides = () => ({back:true,title:'APP 操作教學', body:`
+  <div class="nw" style="border-radius:16px;padding:10px;background:#fffaf2;display:flex;flex-direction:column;gap:10px"><div class="tiny" style="text-align:right">${NEW}</div>
+  ${[['📘','新手秘笈','6 張圖卡，認識每個功能在哪','intro'],['🛒','怎麼買零股','3 步驟，從搜尋到送出','g_buy'],['🐷','怎麼設定定期定額','選標的、金額和扣款日','g_dca'],['📋','怎麼看委託和取消','委託中、已成交、已取消','g_order'],['📝','怎麼回顧投資理由','記下理由，之後一次看','g_reason']].map(([i,t,d,k])=>`<button class="card" style="text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;gap:12px;align-items:center" data-act="tourStart" data-deck="${k}"><span style="font-size:28px">${i}</span><span style="flex:1"><b>${t}</b><br><span class="sub">${d}</span></span><span>›</span></button>`).join('')}</div>`});
+
+/* ----- 我的投資理由：一次看買了什麼、當時為什麼買 ----- */
+SCR.reasons = () => { const f=S.rsFilter||'全部'; const buys=S.trades.filter(t=>t.side==='買'); const list=buys.filter(t=>f==='全部'||(f==='有寫理由'?t.reason:!t.reason));
+  const syms=[...new Set(list.map(t=>t.sym))];
+  return {back:true,title:'我的投資理由', body:`
+  <div class="card nw" style="background:#fffaf2"><div class="row"><b>共 ${buys.length} 筆買進・${buys.filter(t=>t.reason).length} 筆有寫理由 ${NEW}</b></div><p class="sub" style="margin:4px 0 0">一次看每檔買了什麼、當時為什麼買。點進去可以留下回顧。</p></div>
+  <div class="seg">${['全部','有寫理由','沒寫理由'].map(t=>`<button class="${f===t?'on':''}" data-act="rsFilter" data-v="${t}">${t}</button>`).join('')}</div>
+  ${syms.length?syms.map(s=>{const x=P[s], ts=list.filter(t=>t.sym===s), rv=(S.reviews[s]||[])[0]; return `<button class="card" style="text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;gap:6px" data-go="holding" data-sym="${s}">
+    <div class="row" style="width:100%"><b>${x.name} <span class="sub">${s}</span></b><span>›</span></div>
+    ${ts.map(t=>`<div class="rsrow"><span class="tiny">${t.d}・買 ${fmt(t.qty)} 股 @ ${t.price}</span><span>${t.reason?'📝 '+esc(t.reason):'<span class="sub">沒有寫理由</span>'}${t.mood?`<span class="tiny">（心情：${t.mood}）</span>`:''}</span></div>`).join('')}
+    ${rv?`<span class="tiny" style="color:var(--new)">最近回顧：${rv.tag||''}${rv.txt?'・'+esc(rv.txt):''}</span>`:''}</button>`}).join(''):'<div class="card" style="text-align:center;padding:24px"><span class="sub">這個篩選下沒有紀錄</span></div>'}`};
+};
+
+/* ----- IP 票選活動：你最需要哪一種陪伴？ ----- */
+const VOTE_BASE={armo:142,lumi:131,skye:97}; // 示意票數
+SCR.vote = () => { const v=S.myVote, sel=S.voteSel; const tot=Object.keys(VOTE_BASE).reduce((a,k)=>a+VOTE_BASE[k]+(v===k?1:0),0);
+  return {back:true,title:'IP 票選活動', body:`
+  <div class="votehero nw"><span class="badge" style="align-self:flex-start">新增</span><b>投資先生 2.0｜你最需要哪一種陪伴？</b><span>三位角色各陪你跨過一個新手障礙：不會、不想、不敢。選出最懂你的那一位，得票最多的會成為 AI 小幫手主角。</span><span class="tiny" style="color:#cfe0f7">造型為示意，正式票選會使用三位同等級的完稿。</span></div>
+  ${['lumi','skye','armo'].map(k=>{const c=IPS[k]; return `<button class="ipcard ${sel===k?'on':''} ${v?'done':''}" data-act="voteSel" data-v="${k}" ${v?'disabled':''} aria-pressed="${sel===k}">
+    <div class="row" style="align-items:flex-start;gap:10px">${mascot(k,78,sel===k?'cheer':'happy')}<div style="flex:1;text-align:left"><b style="font-size:17px">${c.name} ${c.en}</b><div class="tiny">${c.sp}${S.ip===k?'・<span style="color:var(--new);font-weight:700">目前的小幫手</span>':''}</div>
+      <div class="chips" style="margin-top:4px"><span class="pill">${c.job}</span><span class="pill w">解決「${c.solve}」</span></div></div><span class="radio">${sel===k?'●':''}</span></div>
+    <div class="ipq">「${c.quote}」</div>
+    <div class="tiny" style="text-align:left;line-height:1.6">${c.why}<br>負責：${c.duty}</div>
+    ${v?`<div class="vbar"><i style="width:${(VOTE_BASE[k]+(v===k?1:0))/tot*100}%"></i><span>${Math.round((VOTE_BASE[k]+(v===k?1:0))/tot*100)}%${v===k?'・你投的':''}</span></div>`:''}</button>`}).join('')}
+  ${v?`<div class="ok">感謝投票！你投給了 <b>${IPS[v].name}</b>。目前結果為示意票數，正式結果以活動公告為準。</div>
+    <button class="btn ${S.ip===v?'line':''}" data-act="useIp" data-v="${v}" ${S.ip===v?'disabled':''}>${S.ip===v?IPS[v].name+' 已經在陪你了':'先讓 '+IPS[v].name+' 陪我試試（預覽）'}</button>
+    ${S.ip!=='armo'?`<button class="btn line" data-act="useIp" data-v="armo">換回預設的元小甲</button>`:''}`
+   :`<button class="btn" data-act="castVote" ${sel?'':'disabled'}>${sel?'投給 '+IPS[sel].name:'先選一位角色'}</button>`}
+  <p class="tiny" style="text-align:center;margin:0">落選的角色不會消失，會轉為配角：一位負責任務提醒，一位負責風險陪伴。</p>`};
+};
+
 SCR.help = () => ({back:true,title:'客服與協助', body:`
   <div class="card"><h3>線上客服</h3><p class="sub" style="margin:2px 0 0">現有功能，處理帳務、開戶與系統問題。</p></div>
-  ${S.guide?`<button class="card nw" style="background:#fffaf2;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;gap:10px;align-items:center" data-act="openAI">${sprout(44,'happy')}<span><b>問小芽 ${NEW}</b><br><span class="sub">看不懂名詞或操作，在當下頁面就能問</span></span></button>`:''}`});
+  ${S.guide?`<button class="card nw" style="background:#fffaf2;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;gap:10px;align-items:center" data-act="openAI">${sprout(44,'happy')}<span><b>問⟦IP⟧ ${NEW}</b><br><span class="sub">看不懂名詞或操作，在當下頁面就能問</span></span></button>`:''}`});
 
 /* ----- 體驗區：新手學堂（多鄰國式） ----- */
 const UNITS=[
@@ -917,7 +1137,7 @@ function finishLesson(){ const L=S.lesson,l=findL(L.id); const graded=l.ex.filte
   if(S.pts>=100) rw.push(['🔁','學習點滿 100','可兌換 10 元']);
   const sec=Math.max(20,Math.round((Date.now()-L.start)/1000));
   S.lastResult={rw,id:l.id,xp,acc:Math.round(graded/Math.max(1,graded+L.mistakes)*100),time:Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0'),streakUp};
-  S.lesson=null; stack=[{name:'home',p:{}},{name:'learn',p:{}}]; cur={name:'lessonDone',p:{}}; render(); }
+  S.lesson=null; stack=[{name:'exp',p:{}},{name:'learn',p:{}}]; cur={name:'lessonDone',p:{}}; render(); }
 SCR.lessonDone = () => { const r=S.lastResult, l=findL(r.id); const wk=['一','二','三','四','五','六','日'];
   return {full:true, top:'<div style="height:8px"></div>', body:`<div class="lbody" style="align-items:center;text-align:center;gap:14px">
    <div style="margin-top:8px">${sprout(110,'cheer')}</div><h2 style="margin:0;font-size:24px;color:#c8620e">關卡完成！</h2><div class="sub">「${l.t}」</div>
@@ -938,7 +1158,7 @@ SCR.rewards = () => ({back:true,title:'我的學習獎勵', body:`
   <div class="explain">只要學習就能領，<b>不需要先交易</b>；抵用金只折抵台股電子下單手續費，每筆最多折抵當筆手續費，不能換現金。實際規則以元大公告為準（示意）。</div></div>
   <button class="btn" data-go="learn">回到學習路徑</button>`});
 
-/* ----- 小芽：名詞解釋與情境求助（新手輔助的一部分） ----- */
+/* ----- ⟦IP⟧：名詞解釋與情境求助（新手輔助的一部分） ----- */
 function sheetHTML(){ const o=S.order; if(!S.sheet||!o) return '';
   if(S.sheet==='mode'){ const opts=o.lot==='整股'?[['board','整股 ROD','單位是張，1 張 = 1,000 股']]:[['odd','盤中零股','9:00–13:30，約每分鐘撮合一次'],['after','盤後零股','13:40–14:30 下單，14:30 一次撮合']];
     return `<div class="scrim" data-act="closeSheet"></div><div class="sheet"><div class="sh-h"><b>交易方式</b><button data-act="closeSheet">×</button></div><div class="sh-b">${opts.map(([k,t,d])=>`<button class="optrow ${o.mode===k?'on':''}" data-act="mode" data-v="${k}"><b>${t}</b>${S.guide?`<span class="sub">${d}</span>`:''}</button>`).join('')}</div></div>`; }
@@ -963,14 +1183,18 @@ const KB=[
 const CHIPS={trade:['整股跟零股差在哪？','限價跟市價差在哪？','我會不會違約交割？'],confirm:['我會不會違約交割？','送出後可以取消嗎？'],status:['為什麼還沒成交？','委託中可以取消嗎？'],why:['除息是什麼？'],product:['殖利率是什麼？','持股占比怎麼看？'],compare:['要買哪一檔比較好？','殖利率是什麼？'],dca:['定期定額是什麼？'],holding:['報酬怎麼算？'],_:['為什麼報酬變了？','定期定額是什麼？','要買哪一檔比較好？']};
 function aiAnswer(q){ for(const [re,a,acts] of KB){ if(re.test(q)) return {a,acts}; } return {a:'這題我還不確定怎麼回答，怕給你錯的資訊。你可以換個說法，或聯絡線上客服。'}; }
 function ask(q){ S.ai.open=true; S.sheet=null; if(!S.ai.msgs.length) S.ai.msgs.push({t:greet()}); S.ai.msgs.push({me:true,t:esc(q)}); const r=aiAnswer(q); S.ai.msgs.push({t:r.a,acts:r.acts}); renderOverlay(); }
-function greet(){ return '嗨，我是小芽。我只解釋名詞和操作，不會推薦個股。這一頁有什麼不懂的嗎？'; }
-function renderOverlay(){ const o=$('#overlay');
+function greet(){ return '嗨，我是⟦IP⟧。我只解釋名詞和操作，不會推薦個股。這一頁有什麼不懂的嗎？'; }
+function renderOverlay(){ _ro(); fixIP($('#overlay')); }
+function _ro(){ const o=$('#overlay');
+  if(S.taskPop){ o.innerHTML=taskPopHTML(); return; }
+  if(S.welcome){ o.innerHTML=welcomeHTML(); return; }
+  if(S.tour){ o.innerHTML=tourHTML(); return; }
   if(S.sheet){ o.innerHTML=sheetHTML(); return; }
   if(!S.ai.open){ o.innerHTML=''; return; }
   if(!S.ai.msgs.length) S.ai.msgs.push({t:greet()});
   const chips=CHIPS[cur.name]||CHIPS._;
-  o.innerHTML=`<div class="scrim" data-act="closeAI"></div><div class="sheet tall" role="dialog" aria-label="小芽情境求助">
-    <div class="sh-h">${sprout(30,'happy')}<b>問小芽 <span class="badge">新增</span></b><button data-act="closeAI" aria-label="關閉">×</button></div>
+  o.innerHTML=`<div class="scrim" data-act="closeAI"></div><div class="sheet tall" role="dialog" aria-label="⟦IP⟧情境求助">
+    <div class="sh-h">${sprout(30,'happy')}<b>問⟦IP⟧ <span class="badge">新增</span></b><button data-act="closeAI" aria-label="關閉">×</button></div>
     <div class="msgs" id="msgs">${S.ai.msgs.map(m=>`<div class="m ${m.me?'me':'bot'}">${m.t}${m.acts?`<div class="acts">${m.acts.map(([t,g])=>`<button class="btn sm ghost" data-act="aiGo" data-g="${g}">${t}</button>`).join('')}</div>`:''}</div>`).join('')}</div>
     <div class="sh-f"><div class="chips">${chips.map(c=>`<button class="chip" data-act="ask" data-q="${c}">${c}</button>`).join('')}</div>
       <form id="aiForm"><input id="aiInput" placeholder="輸入問題，例如：零股是什麼？" autocomplete="off"><button class="btn sm" type="submit">送出</button></form>
@@ -996,10 +1220,13 @@ function render(){
   const fab=$('#fab'); fab.classList.toggle('lift',!!s.fixed); fab.style.display=(s.full||!S.guide)?'none':'';
   $('#nav').style.display=s.full?'none':'';
   sc.style.paddingBottom=s.fixed?'20px':'96px';
-  renderOverlay();
+  renderOverlay(); fixIP();
 }
 
 /* ---------- 事件 ---------- */
+let tx=null; document.addEventListener('touchstart',e=>{ if(S.tour&&e.target.closest('.tour')) tx=e.touches[0].clientX; },{passive:true});
+document.addEventListener('touchend',e=>{ if(tx==null||!S.tour) return; const dx=e.changedTouches[0].clientX-tx; tx=null; const n=DECKS[S.tour.deck].cards.length;
+  if(dx<-40&&S.tour.i<n-1){ S.tour.i++; renderOverlay(); } else if(dx>40&&S.tour.i>0){ S.tour.i--; renderOverlay(); } });
 document.addEventListener('change',e=>{ const t=e.target;
   if(t.dataset.cmp!=null){ S.cmp[+t.dataset.cmp]=t.value; render(); }
   else if(t.hasAttribute('data-dcaday')){ S._dca.day=+t.value; render(); }
@@ -1012,7 +1239,7 @@ document.addEventListener('input',e=>{ const t=e.target;
 document.addEventListener('click',e=>{
   if(!e.target.closest('#phone')) return;
   if(e.target.closest('#fab')){ S.ai.open=true; S.sheet=null; renderOverlay(); return; }
-  const g=e.target.closest('[data-go]'); if(g){ const p={}; if(g.dataset.sym) p.sym=g.dataset.sym; if(g.dataset.id) p.id=+g.dataset.id; if(g.dataset.go==='dca') S._dca=null; if(g.dataset.go==='holding') S._rv=null; go(g.dataset.go,p); return; }
+  const g=e.target.closest('[data-go]'); if(g){ const p={}; if(g.dataset.sym) p.sym=g.dataset.sym; if(g.dataset.id) p.id=+g.dataset.id; if(g.dataset.go==='dca') S._dca=null; if(g.dataset.go==='holding') S._rv=null; if(g.dataset.go==='sim'){ S._simInit=false; if(g.dataset.sym&&S.simOrder) S.simOrder.sym=g.dataset.sym; } go(g.dataset.go,p); return; }
   const a=e.target.closest('[data-act]'); if(!a||a.disabled) return; const d=a.dataset, o=S.order;
   switch(d.act){
     case 'back': back(); break;
@@ -1059,6 +1286,24 @@ document.addEventListener('click',e=>{
     case 'rvtag': S._rv.tag=S._rv.tag===d.v?null:d.v; render(); break;
     case 'saveRv': { const r=S._rv; (S.reviews[d.sym]=S.reviews[d.sym]||[]).unshift({d:'2026/11/16',tag:r.tag,txt:r.txt.trim()}); S._rv={tag:null,txt:''}; S.reviewed=true; render(); toast('已儲存回顧'); break; }
     case 'startLesson': startLesson(d.id); break;
+    case 'taskPopClose': S.taskPop=false; renderOverlay(); break;
+    case 'taskPopGo': { S.taskPop=false; const tk=nextTask(); renderOverlay(); const m=tk.a.match(/data-(act|go)="([^"]+)"(?: data-(id|sym|v)="([^"]+)")?/);
+      if(m[1]==='act'&&m[2]==='startLesson') startLesson(m[4]); else if(m[1]==='act'&&m[2]==='openDca'){ S._dca=null; go('dca',{}); } else if(m[1]==='act'&&m[2]==='tradeSub'){ S.tradeSub=m[4]; stack=[]; cur={name:'trade',p:{}}; render(); } else if(m[1]==='go'){ const pp={}; if(m[3]==='sym') pp.sym=m[4]; go(m[2],pp); } break; }
+    case 'voteSel': S.voteSel=d.v; render(); break;
+    case 'castVote': if(S.voteSel){ S.myVote=S.voteSel; try{ localStorage.setItem('tzxs_vote',S.myVote); }catch(e){} render(); toast('投票成功！謝謝你'); } break;
+    case 'useIp': S.ip=d.v; setFab(); render(); toast('現在由 '+IPS[d.v].name+' 陪你'); break;
+    case 'tourStart': S.welcome=false; S.tour={deck:d.deck,i:0}; renderOverlay(); break;
+    case 'tourNext': S.tour.i++; renderOverlay(); break;
+    case 'tourPrev': S.tour.i=Math.max(0,S.tour.i-1); renderOverlay(); break;
+    case 'tourEnd': { S.welcome=false; S.tour=null; try{ localStorage.setItem('tzxs_intro_seen','1'); }catch(e){}
+      const th=d.then; if(th==='lesson') startLesson('e1'); else if(th==='trade'||th==='orders'){ S.tradeSub=th==='trade'?'order':'orders'; stack=[]; cur={name:'trade',p:{}}; render(); } else if(th==='dca'){ S._dca=null; go('dca',{}); } else if(th) go(th,{}); else renderOverlay(); break; }
+    case 'rsFilter': S.rsFilter=d.v; render(); break;
+    case 'simset': { const so=S.simOrder; if(d.k==='qty') so.qty=+d.v; else if(d.k==='lot'){ so.lot=d.v; so.qty=d.v==='整股'?1:50; } else so.sym=d.v; render(); break; }
+    case 'simqty': { const so=S.simOrder, st=so.lot==='整股'?1:(so.qty>=100?50:10); so.qty=Math.max(1,Math.min(so.lot==='整股'?99:999,so.qty+(+d.d)*st)); render(); break; }
+    case 'simBuy': { const so=S.simOrder, x=P[so.sym], sh=so.lot==='整股'?so.qty*1000:so.qty, amt=Math.round(sh*x.price), fee=Math.max(so.lot==='整股'?20:1,Math.round(amt*0.001425)); if(amt+fee>S.simCash) break;
+      S.simCash-=amt+fee; const h=S.simHold[so.sym]; S.simHold[so.sym]={qty:(h?h.qty:0)+sh}; render(); toast('模擬成交：'+fmt(sh)+' 股（不會真的下單）'); break; }
+    case 'simReset': S.simCash=100000; S.simHold={}; render(); toast('已重設模擬資金'); break;
+    case 'calcSym': S.calcSym=d.v; render(); break;
     case 'node': { const l=findL(d.id), nl=nextLesson(); if(S.done.includes(l.id)||(nl&&nl.id===l.id)) startLesson(l.id); else toast('先完成前面的關卡，就會解鎖'); break; }
     case 'chest': { if(d.open!=='1'){ toast('完成前一關就能打開寶箱'); break; } if(S.chests.includes(d.id)){ toast('這個寶箱已經領過了'); break; } S.chests.push(d.id); addPts(5,'打開寶箱'); render(); toast('寶箱打開！+5 學習點'+(S.pts>=100?'，可以兌換抵用金了':'')); break; }
     case 'redeem': if(S.pts>=100){ S.pts-=100; S.ledger.unshift({t:'學習點兌換',v:-100,pt:true,d:'11/16'}); addCredit(10,'學習點兌換抵用金'); render(); toast('已兌換 10 元手續費抵用金'); } break;
@@ -1077,7 +1322,7 @@ document.addEventListener('click',e=>{
       if(ex.type==='choice') ok=L.sel===ex.a; else if(ex.type==='fill') ok=L.fill===ex.a; else if(ex.type==='sim'){ const c=simCalc(); ok=L.sim.lot==='零股'&&c.amt<=10000&&c.amt>=8000; }
       L.checked=true; L.right=ok; if(ok) L.correct++; else { L.mistakes++; L.queue.push(L.queue[L.pos]); } render(); break; }
     case 'lnext': { const L=S.lesson; L.pos++; if(L.pos>=L.queue.length) finishLesson(); else { resetEx(); render(); } break; }
-    case 'toPath': stack=[{name:'home',p:{}}]; cur={name:'learn',p:{}}; render(); break;
+    case 'toPath': stack=[{name:'exp',p:{}}]; cur={name:'learn',p:{}}; render(); break;
     case 'doCta': { const l=findL(d.id); const [,kind,arg]=l.cta;
       if(kind==='buy'){ S.order=newOrder(arg,'零股'); S.tradeSub='order'; stack=[]; cur={name:'trade',p:{}}; }
       else if(kind==='inv'){ S.tradeSub='inv'; stack=[]; cur={name:'trade',p:{}}; }
@@ -1090,7 +1335,10 @@ document.addEventListener('click',e=>{
   }
 });
 
-$('#fab').innerHTML=sprout(34,'happy')+'問小芽<span class="badge">新增</span>';
+S.tour={deck:'intro',i:0}; // 每次打開 App 都先顯示新手秘笈
+function setFab(){ $('#fab').innerHTML=sprout(34,'happy')+'問'+ipName()+'<span class="badge">新增</span>'; $('#fab').setAttribute('aria-label','問'+ipName()); }
+try{ const mv=localStorage.getItem('tzxs_vote'); if(mv&&IPS[mv]) S.myVote=mv; }catch(e){}
+setFab();
 render();
 })();
 </script>
